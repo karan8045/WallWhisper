@@ -1,0 +1,22 @@
+# WallWhisper — Task Tracker
+
+- [x] Inspect workspace, Python environments, camera hardware, and GitHub CLI auth
+- [x] Set up Python 3.11 `.venv`, install verified dependencies, download official MediaPipe `hand_landmarker.task`
+- [x] Write `PLAN.md`, `TASKS.md`, `LICENSE`, and `docs/*`
+- [x] Implement `wallwhisper/core/` (config, event_bus, state_manager, permissions, application)
+- [x] Implement `wallwhisper/storage/` (database, migrations, profiles, model_storage)
+- [x] Implement `wallwhisper/camera/` (frame_buffer, preprocessing, capture, camera_manager)
+- [x] Implement `wallwhisper/vision/` (smoothing, hand_identity, landmark_features, fingertip_tracker, hand_tracker, surface_detector, paper_detector, marker_tracker)
+- [x] Implement `wallwhisper/calibration/` (homography, coordinate_mapper, surface_calibration, camera_calibration, auto_recalibration)
+- [x] Implement `wallwhisper/contact/` (base_detector, motion_detector, depth_estimator, posture_detector, shadow_detector, audio_detector, contact_classifier, sensor_fusion, state_machine)
+- [x] Implement `wallwhisper/gestures/` (static_gestures, dynamic_gestures, custom_gestures, gesture_trainer, gesture_recognizer)
+- [x] Implement `wallwhisper/audio/` (synthesis, playback, audio_capture, instruments)
+- [x] Implement `wallwhisper/automation/` (emergency_stop, action_registry, mouse_controller, keyboard_controller, media_controller)
+- [x] Implement `wallwhisper/interactions/` (trackpad, keyboard, drawing, music, instruments, custom_controls, presentation)
+- [x] Implement `wallwhisper/diagnostics/` (performance, accuracy, reports)
+- [x] Implement `wallwhisper/ui/` (theme, components, camera_view, onboarding, live_vision, calibration_view, trackpad_view, keyboard_view, drawing_studio, music_view, instruments_view, gesture_studio, control_editor, profiles_view, diagnostics, settings, main_window)
+- [x] Implement `wallwhisper/main.py`, `pyproject.toml`, `requirements.txt`, `scripts/`, `packaging/wallwhisper.spec`
+- [x] Write and run automated tests (24/24 passing with `pytest` + `pytest-qt`)
+- [x] Verify MediaPipe Hand Landmarker initialization with official `hand_landmarker.task`
+- [ ] Initialize Git repository and push to GitHub (`karan8045/WallWhisper`)
+- [ ] Generate LinkedIn showcase image and draft LinkedIn post copy
